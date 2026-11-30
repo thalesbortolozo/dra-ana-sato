@@ -254,9 +254,13 @@ body.clean .pnote{display:none}
 /* avaliações */
 #avaliacoes{background:var(--sage-l)}
 .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:0 auto}
-.rev{background:#fff;border:1px dashed var(--gold);border-radius:4px;padding:26px;color:var(--gray);font-size:.9rem}
+.rev{margin:0;background:#fff;border:1px solid var(--gold-l);border-radius:4px;padding:26px;color:var(--ink);font-size:.95rem}
+.rev blockquote{margin:0;font-family:"Forum",serif;font-size:1.3rem;line-height:1.35}
+.rev.score{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--paper)}
+.rev .num{font-family:"Forum",serif;font-size:3.2rem;line-height:1;color:var(--sage-d)}
+.rev.score a{margin-top:12px;color:var(--sage-d);font-size:.86rem}
 .rev .stars{color:var(--gold);letter-spacing:3px;margin-bottom:10px}
-.rev .who{display:block;margin-top:12px;font-size:.8rem}
+.rev .who{display:block;margin-top:12px;font-size:.82rem;color:var(--gray)}
 
 /* barra fixa mobile */
 .mbar{display:none}
@@ -379,13 +383,13 @@ body.clean .pnote{display:none}
 </div></section>
 
 <section id="avaliacoes"><div class="wrap"><img class="mark" src="assets/monograma.webp" alt="" width="319" height="242"><h2>O que dizem os pacientes</h2>
-<p class="lede">Avaliações publicadas no Google.</p>
+<p class="lede">Avaliações de pacientes atendidos pela plataforma Fácil Consulta.</p>
 <div class="reviews">
-<div class="rev"><div class="stars">★★★★★</div>Espaço reservado para uma avaliação real do Google.<span class="who">Nome do paciente, Google</span></div>
-<div class="rev"><div class="stars">★★★★★</div>Espaço reservado para uma avaliação real do Google.<span class="who">Nome do paciente, Google</span></div>
-<div class="rev"><div class="stars">★★★★★</div>Espaço reservado para uma avaliação real do Google.<span class="who">Nome do paciente, Google</span></div>
+<div class="rev score"><span class="num">4,91</span><div class="stars" aria-label="Nota 4,91 de 5">★★★★★</div><span class="who">11 avaliações no Fácil Consulta</span><a href="https://facilconsulta.com.br/site/profissional/ana-cristina-toyama-sato/sao-paulo/sp/parceiro" target="_blank" rel="noopener">Ver todas as avaliações</a></div>
+<figure class="rev"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“A consulta foi tranquila e esclarecedora, ótimo atendimento.”</blockquote><figcaption class="who">Maria H., novembro de 2026</figcaption></figure>
+<figure class="rev"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“Ótima profissional, muito simpática e deixou tudo muito explicado. Obrigada”</blockquote><figcaption class="who">Lidiane D., outubro de 2026</figcaption></figure>
 </div>
-<p class="pnote"><b>Nota do protótipo:</b> só entra quando existir o Perfil de Empresa no Google com avaliações reais. O CFM permite repostar elogios sóbrios, sem promessa de resultado. Até lá, esta seção fica fora do site.</p>
+<p class="pnote"><b>Nota do protótipo:</b> avaliações reais do Fácil Consulta (nota 4,91, 11 avaliações). Escolhi depoimentos sóbrios, como pede o CFM; ficaram de fora os que falam em resultado ('vamos aguardar os resultados') ou soam como garantia ('ela sabe o que está fazendo'). Quando existir o Perfil no Google, as avaliações de lá entram aqui também.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><h2>Perguntas frequentes</h2>
