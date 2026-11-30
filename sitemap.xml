@@ -1,7 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://draanasato.com.br/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://draanasato.com.br/assets/ana.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://draanasato.com.br/sobre-a-dra-ana-sato/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image><image:loc>https://draanasato.com.br/assets/ana.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://draanasato.com.br/teleconsulta-com-alergista/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
