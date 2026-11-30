@@ -332,6 +332,20 @@ footer{padding:40px 0 52px;font-size:.82rem;color:var(--gray)}footer .wrap{displ
 .faq-item p{margin:0 0 22px;color:var(--gray);max-width:44em}
 .hero .fullname{font-size:1rem;color:var(--gray);letter-spacing:.02em;margin:-8px 0 18px}
 
+#congressos{background:var(--ivory)}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.cg{margin:0;background:#fff;border:1px solid var(--gold-l);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.cg a{display:block;overflow:hidden}
+.cg img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}
+.cg a:hover img{transform:scale(1.03)}
+.cg figcaption{padding:16px 18px 20px;font-size:.86rem;line-height:1.5}
+.cg strong{display:block;font-family:"Forum",serif;font-weight:400;font-size:1.12rem;line-height:1.25;color:var(--ink);margin-bottom:4px}
+.cg .where{display:block;color:var(--gold);font-weight:500;font-size:.8rem;margin-bottom:8px}
+.cg .work{display:block;color:var(--gray)}
+.article .cgrid{grid-template-columns:repeat(2,1fr);margin:8px 0 0}
+@media (max-width:1000px){.cgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.cgrid,.article .cgrid{grid-template-columns:1fr}}
+
 .crumbs{font-size:.82rem;color:var(--gray);margin:0 0 22px}
 .crumbs a{color:var(--sage-d);text-decoration:none}.crumbs a:hover{text-decoration:underline}
 .page-hero{background:var(--ivory);padding:56px 0 52px}
